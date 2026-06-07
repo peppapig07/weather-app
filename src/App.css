@@ -1,0 +1,94 @@
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  transition: 0.5s ease;
+}
+
+/* WEATHER BACKGROUNDS */
+.sunny {
+  background: linear-gradient(120deg, #f6d365, #fda085);
+}
+
+.rainy {
+  background: linear-gradient(120deg, #4e54c8, #8f94fb);
+}
+
+.cloudy {
+  background: linear-gradient(120deg, #bdc3c7, #2c3e50);
+}
+
+.default {
+  background: linear-gradient(120deg, #74ebd5, #acb6e5);
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ICON */
+.icon {
+  font-size: 60px;
+  margin-bottom: 10px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(5px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(5px); }
+}
+
+/* INPUT */
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #000;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* RESULT */
+.result {
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f7f9fc;
+}
+
+/* ERROR */
+.error {
+  margin-top: 10px;
+  color: red;
+  font-weight: bold;
+}
+
+/* LOADING */
+.loading {
+  margin-top: 10px;
+  color: #333;
+}
